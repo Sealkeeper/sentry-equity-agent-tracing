@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentry-equity-agent-tracing"
+version = "1.0.0"
+description = "Production Sentry AI Agent Tracing (Before vs. After) for a US Equity Research MCP Agent grounded in SEC EDGAR XBRL filings."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Sealkeeper"}
+]
+dependencies = [
+    "sentry-sdk>=3.0.0",
+]
+
+[project.scripts]
+us-equity-research-mcp = "us_equity_research_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
